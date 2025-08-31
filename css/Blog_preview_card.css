@@ -1,0 +1,107 @@
+body {
+    font-family: "Figtree", sans-serif;
+    background-color: #f4d04eff;
+}
+* {
+    box-sizing: border-box;
+}
+:root {
+    --main-color: #f4d04eff;
+    --card-background-color: #ffffffff;
+    --p_color: #6b6b6b;
+    --second-color: #121212ff;
+    --p_Font_size: 16px;
+}
+
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.container p {
+    font-size: 0.9rem;
+}
+.container .card {
+    width: 370px;
+    background-color: var(--card-background-color);
+    padding: 1.5rem;
+    border-radius: 15px;
+    border: 1px solid var(--second-color);
+    box-shadow: 7px 7px 0px var(--second-color);
+}
+@media (max-width: 768px) {
+    .container .card {
+        width: 340px;
+    }
+}
+.container .card > img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+.container .card > p:nth-child(2) {
+    padding: 10px;
+    background-color: var(--main-color);
+    width: fit-content;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 800;
+}
+.container .card > p:nth-child(3) {
+    font-weight: 400;
+}
+.container .card > p:nth-child(4) {
+    font-size: 1.4rem;
+    font-weight: 800;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+.container .card > p:nth-child(4):hover {
+    color: var(--main-color);
+}
+.container .card > p:nth-child(5) {
+    color: var(--p_color);
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+.container .card .avatar {
+    display: flex;
+    align-items: center;
+}
+.container .card .avatar img {
+    max-width: 35px;
+}
+.container .card .avatar p {
+    margin-left: 15px;
+    font-size: .7rem;
+    font-weight: 800;
+}
+.container > p:last-child {
+    font-size: 0.5rem;
+    margin-top: 4rem;
+    text-align: center;
+}
+.container p:last-child span {
+    text-decoration: underline;
+    display: inline-block;
+    color: #00962a;
+    font-weight: 700;
+    font-size: .7rem;
+    cursor: pointer;
+    animation: names 4s linear infinite;
+}
+@keyframes names {
+    0%, 100% {
+        color: #00962a;
+    }
+    25% {
+        color: #009688;
+    }
+    50% {
+        color: #2196f3;
+    }
+    75% {
+        color: #9c27b0;
+    }
+}
