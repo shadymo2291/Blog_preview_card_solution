@@ -10,18 +10,18 @@
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: https://github.com/shadymo2291/Blog_preview_card_solution
 
 ### Built with
 
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
-- hover pseudo class
+- hover pseudo-class
 
 ### What I learned
 
-in this project i used some CSS properties to help for responsive font size, such as @media, also i learned how to use hover pseudo class and transition.
+In this project, I used some CSS properties to help with responsive font size, such as @media, also I learned how to use the hover pseudo-class and transition.
 
 To see how you can add code snippets, see below:
 
@@ -41,7 +41,7 @@ I want to learn more about responsive websites and other properties and CSS func
 
 ### Useful resources
 
-- [w3schools](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) - This helped me for using hover pseudo class.
+- [w3schools](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) - This helped me use the hover pseudo-class.
 
 ## Author
 
